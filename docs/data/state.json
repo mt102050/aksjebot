@@ -1,25 +1,25 @@
 {
  "version": 1,
- "last_date": "2026-12-22",
+ "last_date": "2026-12-23",
  "last_review": "2026-12",
  "ew": {
   "NO": {
-   "level": 105.0390386623056,
-   "date": "2026-12-22"
+   "level": 105.50875726040722,
+   "date": "2026-12-23"
   },
   "US": {
-   "level": 99.78974272369959,
-   "date": "2026-12-21"
+   "level": 100.39467657625389,
+   "date": "2026-12-23"
   },
   "EU": {
-   "level": 102.45752818680964,
-   "date": "2026-12-22"
+   "level": 103.53241921169732,
+   "date": "2026-12-23"
   }
  },
  "real": {
-  "US": 7349.16015625,
-  "NO": 2121.030029296875,
-  "EU": 647.0999755859375
+  "US": 7378.43994140625,
+  "NO": 2154.97998046875,
+  "EU": 657.0700073242188
  },
  "long": {
   "open": {
@@ -31,7 +31,7 @@
     "entry_price": 212.6999969482422,
     "entry_ew": 100.0,
     "entry_real": 2125.050048828125,
-    "last_price": 219.5
+    "last_price": 220.5
    },
    "ALL": {
     "ticker": "ALL",
@@ -41,7 +41,7 @@
     "entry_price": 255.9499969482422,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 257.7900085449219
+    "last_price": 260.8999938964844
    },
    "MU": {
     "ticker": "MU",
@@ -51,7 +51,7 @@
     "entry_price": 903.7000122070312,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 800.0
+    "last_price": 771.030029296875
    },
    "SNDK": {
     "ticker": "SNDK",
@@ -61,7 +61,7 @@
     "entry_price": 1255.5799560546875,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 91.8499984741211
+    "last_price": 87.31500244140625
    },
    "ACGL": {
     "ticker": "ACGL",
@@ -71,7 +71,7 @@
     "entry_price": 102.33999633789062,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 100.77999877929688
+    "last_price": 102.37000274658203
    },
    "MO": {
     "ticker": "MO",
@@ -81,7 +81,7 @@
     "entry_price": 73.62000274658203,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 75.80000305175781
+    "last_price": 76.83000183105469
    },
    "BMY": {
     "ticker": "BMY",
@@ -91,7 +91,7 @@
     "entry_price": 61.61000061035156,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 55.75
+    "last_price": 56.099998474121094
    },
    "PNC": {
     "ticker": "PNC",
@@ -101,7 +101,7 @@
     "entry_price": 225.83999633789062,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 200.1699981689453
+    "last_price": 201.47000122070312
    },
    "CPAY": {
     "ticker": "CPAY",
@@ -111,7 +111,7 @@
     "entry_price": 399.7200012207031,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 458.6300048828125
+    "last_price": 465.8800048828125
    },
    "HST": {
     "ticker": "HST",
@@ -121,7 +121,7 @@
     "entry_price": 25.059999465942383,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 23.850000381469727
+    "last_price": 24.040000915527344
    },
    "USB": {
     "ticker": "USB",
@@ -131,7 +131,7 @@
     "entry_price": 59.70000076293945,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 52.619998931884766
+    "last_price": 52.9900016784668
    },
    "REGN": {
     "ticker": "REGN",
@@ -141,7 +141,7 @@
     "entry_price": 807.6699829101562,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 1029.8599853515625
+    "last_price": 1043.3399658203125
    },
    "EXPE": {
     "ticker": "EXPE",
@@ -151,7 +151,7 @@
     "entry_price": 283.9700012207031,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 236.77999877929688
+    "last_price": 233.0800018310547
    },
    "PM": {
     "ticker": "PM",
@@ -161,7 +161,7 @@
     "entry_price": 201.8699951171875,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 180.67999267578125
+    "last_price": 183.8699951171875
    },
    "HAS": {
     "ticker": "HAS",
@@ -171,7 +171,7 @@
     "entry_price": 117.95999908447266,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 105.06999969482422
+    "last_price": 107.44999694824219
    },
    "INDU-C.ST": {
     "ticker": "INDU-C.ST",
@@ -181,7 +181,7 @@
     "entry_price": 510.79998779296875,
     "entry_ew": 100.0,
     "entry_real": 640.6599731445312,
-    "last_price": 540.4000244140625
+    "last_price": 548.7999877929688
    },
    "BMPS.MI": {
     "ticker": "BMPS.MI",
@@ -191,7 +191,7 @@
     "entry_price": 10.87399959564209,
     "entry_ew": 100.0,
     "entry_real": 640.6599731445312,
-    "last_price": 10.911999702453613
+    "last_price": 11.043999671936035
    },
    "EVO.ST": {
     "ticker": "EVO.ST",
@@ -201,7 +201,7 @@
     "entry_price": 837.0,
     "entry_ew": 100.0,
     "entry_real": 640.6599731445312,
-    "last_price": 903.4000244140625
+    "last_price": 909.5999755859375
    },
    "ELE.MC": {
     "ticker": "ELE.MC",
@@ -211,7 +211,7 @@
     "entry_price": 43.849998474121094,
     "entry_ew": 100.0,
     "entry_real": 640.6599731445312,
-    "last_price": 43.91999816894531
+    "last_price": 44.68000030517578
    },
    "AENA.MC": {
     "ticker": "AENA.MC",
@@ -221,7 +221,7 @@
     "entry_price": 26.6200008392334,
     "entry_ew": 100.0,
     "entry_real": 640.6599731445312,
-    "last_price": 28.18000030517578
+    "last_price": 28.34000015258789
    },
    "ABI.BR": {
     "ticker": "ABI.BR",
@@ -231,7 +231,7 @@
     "entry_price": 73.5999984741211,
     "entry_ew": 100.0,
     "entry_real": 640.6599731445312,
-    "last_price": 70.54000091552734
+    "last_price": 70.72000122070312
    },
    "IAG.MC": {
     "ticker": "IAG.MC",
@@ -241,7 +241,7 @@
     "entry_price": 4.9079999923706055,
     "entry_ew": 100.0,
     "entry_real": 640.6599731445312,
-    "last_price": 5.443999767303467
+    "last_price": 5.526000022888184
    },
    "PNDORA.CO": {
     "ticker": "PNDORA.CO",
@@ -251,7 +251,7 @@
     "entry_price": 838.4000244140625,
     "entry_ew": 100.0,
     "entry_real": 640.6599731445312,
-    "last_price": 903.2000122070312
+    "last_price": 910.7999877929688
    },
    "SOF.BR": {
     "ticker": "SOF.BR",
@@ -261,7 +261,7 @@
     "entry_price": 269.6000061035156,
     "entry_ew": 100.0,
     "entry_real": 640.6599731445312,
-    "last_price": 286.20001220703125
+    "last_price": 291.3999938964844
    },
    "ORNBV.HE": {
     "ticker": "ORNBV.HE",
@@ -271,7 +271,7 @@
     "entry_price": 96.3499984741211,
     "entry_ew": 100.0,
     "entry_real": 640.6599731445312,
-    "last_price": 104.5
+    "last_price": 105.9000015258789
    },
    "NONG.OL": {
     "ticker": "NONG.OL",
@@ -281,7 +281,7 @@
     "entry_price": 178.5,
     "entry_ew": 101.4498204988306,
     "entry_real": 2116.199951171875,
-    "last_price": 184.9600067138672
+    "last_price": 186.1199951171875
    },
    "INVE-B.ST": {
     "ticker": "INVE-B.ST",
@@ -291,7 +291,7 @@
     "entry_price": 427.1000061035156,
     "entry_ew": 100.8647799057224,
     "entry_real": 649.4400024414062,
-    "last_price": 420.79998779296875
+    "last_price": 426.1499938964844
    },
    "PUB.PA": {
     "ticker": "PUB.PA",
@@ -301,7 +301,7 @@
     "entry_price": 100.1500015258789,
     "entry_ew": 100.8647799057224,
     "entry_real": 649.4400024414062,
-    "last_price": 104.19999694824219
+    "last_price": 104.8499984741211
    },
    "ASML.AS": {
     "ticker": "ASML.AS",
@@ -311,7 +311,7 @@
     "entry_price": 1412.800048828125,
     "entry_ew": 100.8647799057224,
     "entry_real": 649.4400024414062,
-    "last_price": 1254.0
+    "last_price": 1262.199951171875
    },
    "HON": {
     "ticker": "HON",
@@ -321,7 +321,7 @@
     "entry_price": 233.86000061035156,
     "entry_ew": 101.0979120772467,
     "entry_real": 7404.2001953125,
-    "last_price": 229.60000610351562
+    "last_price": 231.82000732421875
    },
    "ERIC-B.ST": {
     "ticker": "ERIC-B.ST",
@@ -331,7 +331,7 @@
     "entry_price": 106.80000305175781,
     "entry_ew": 100.76532859815676,
     "entry_real": 643.9199829101562,
-    "last_price": 109.6500015258789
+    "last_price": 112.75
    },
    "RING.OL": {
     "ticker": "RING.OL",
@@ -393,7 +393,7 @@
     "entry_ew": 104.17089056035667,
     "entry_real": 650.719970703125,
     "kind": "ny 52-ukers topp",
-    "last_price": 59.2599983215332
+    "last_price": 59.439998626708984
    },
    "PTC": {
     "ticker": "PTC",
@@ -404,7 +404,7 @@
     "entry_ew": 99.25898575743238,
     "entry_real": 7323.6298828125,
     "kind": "ny 52-ukers topp",
-    "last_price": 196.57000732421875
+    "last_price": 196.42999267578125
    },
    "VEEV": {
     "ticker": "VEEV",
@@ -415,7 +415,7 @@
     "entry_ew": 99.25898575743238,
     "entry_real": 7323.6298828125,
     "kind": "tilbakegang i opptrend",
-    "last_price": 268.9200134277344
+    "last_price": 272.2699890136719
    },
    "DNB.OL": {
     "ticker": "DNB.OL",
@@ -426,7 +426,7 @@
     "entry_ew": 100.22872557355623,
     "entry_real": 2073.85009765625,
     "kind": "ny 52-ukers topp",
-    "last_price": 316.20001220703125
+    "last_price": 319.3999938964844
    },
    "WWI.OL": {
     "ticker": "WWI.OL",
@@ -437,7 +437,7 @@
     "entry_ew": 100.22872557355623,
     "entry_real": 2073.85009765625,
     "kind": "ny 52-ukers topp",
-    "last_price": 967.0
+    "last_price": 971.0
    },
    "PM": {
     "ticker": "PM",
@@ -448,7 +448,7 @@
     "entry_ew": 97.50120107109072,
     "entry_real": 7175.830078125,
     "kind": "tilbakegang i opptrend",
-    "last_price": 180.67999267578125
+    "last_price": 183.8699951171875
    },
    "BMED.MI": {
     "ticker": "BMED.MI",
@@ -459,7 +459,7 @@
     "entry_ew": 97.68696090316217,
     "entry_real": 625.6500244140625,
     "kind": "tilbakegang i opptrend",
-    "last_price": 21.079999923706055
+    "last_price": 21.31999969482422
    },
    "HEXA-B.ST": {
     "ticker": "HEXA-B.ST",
@@ -470,7 +470,7 @@
     "entry_ew": 97.68696090316217,
     "entry_real": 625.6500244140625,
     "kind": "tilbakegang i opptrend",
-    "last_price": 107.0999984741211
+    "last_price": 108.5
    },
    "SAP.DE": {
     "ticker": "SAP.DE",
@@ -481,7 +481,7 @@
     "entry_ew": 99.39515697986543,
     "entry_real": 632.739990234375,
     "kind": "tilbakegang i opptrend",
-    "last_price": 187.47999572753906
+    "last_price": 189.72000122070312
    },
    "EVO.ST": {
     "ticker": "EVO.ST",
@@ -492,7 +492,7 @@
     "entry_ew": 100.76532859815676,
     "entry_real": 643.9199829101562,
     "kind": "ny 52-ukers topp",
-    "last_price": 903.4000244140625
+    "last_price": 909.5999755859375
    },
    "ARGX.BR": {
     "ticker": "ARGX.BR",
@@ -503,7 +503,7 @@
     "entry_ew": 101.54788897504717,
     "entry_real": 656.6699829101562,
     "kind": "ny 52-ukers topp",
-    "last_price": 1063.5
+    "last_price": 1081.0
    },
    "ORNBV.HE": {
     "ticker": "ORNBV.HE",
@@ -514,7 +514,7 @@
     "entry_ew": 102.44767966185057,
     "entry_real": 654.989990234375,
     "kind": "ny 52-ukers topp",
-    "last_price": 104.5
+    "last_price": 105.9000015258789
    },
    "MEDI.OL": {
     "ticker": "MEDI.OL",
@@ -525,7 +525,7 @@
     "entry_ew": 102.7106447073825,
     "entry_real": 2142.77001953125,
     "kind": "ny 52-ukers topp",
-    "last_price": 345.0
+    "last_price": 350.0
    },
    "MA": {
     "ticker": "MA",
@@ -536,7 +536,7 @@
     "entry_ew": 100.51447956246417,
     "entry_real": 7257.080078125,
     "kind": "ny 52-ukers topp",
-    "last_price": 658.989990234375
+    "last_price": 673.3699951171875
    },
    "MO": {
     "ticker": "MO",
@@ -547,7 +547,7 @@
     "entry_ew": 100.51447956246417,
     "entry_real": 7257.080078125,
     "kind": "ny 52-ukers topp",
-    "last_price": 75.80000305175781
+    "last_price": 76.83000183105469
    },
    "ODL.OL": {
     "ticker": "ODL.OL",
@@ -558,7 +558,7 @@
     "entry_ew": 102.44576365959077,
     "entry_real": 2132.669921875,
     "kind": "ny 52-ukers topp",
-    "last_price": 110.80000305175781
+    "last_price": 108.80000305175781
    },
    "RED.MC": {
     "ticker": "RED.MC",
@@ -580,7 +580,7 @@
     "entry_ew": 101.46200553679434,
     "entry_real": 647.8099975585938,
     "kind": "ny 52-ukers topp",
-    "last_price": 17.729999542236328
+    "last_price": 17.940000534057617
    },
    "ABNB": {
     "ticker": "ABNB",
@@ -591,7 +591,7 @@
     "entry_ew": 97.74437424247165,
     "entry_real": 7066.169921875,
     "kind": "ny 52-ukers topp",
-    "last_price": 185.17999267578125
+    "last_price": 183.60000610351562
    },
    "LOTB.BR": {
     "ticker": "LOTB.BR",
@@ -602,7 +602,7 @@
     "entry_ew": 101.10110927064946,
     "entry_real": 643.6699829101562,
     "kind": "ny 52-ukers topp",
-    "last_price": 14520.0
+    "last_price": 14720.0
    },
    "COP": {
     "ticker": "COP",
@@ -613,7 +613,7 @@
     "entry_ew": 97.74437424247165,
     "entry_real": 7066.169921875,
     "kind": "tilbakegang i opptrend",
-    "last_price": 132.3699951171875
+    "last_price": 135.3699951171875
    },
    "WKL.AS": {
     "ticker": "WKL.AS",
@@ -624,7 +624,7 @@
     "entry_ew": 101.10110927064946,
     "entry_real": 643.6699829101562,
     "kind": "ny 52-ukers topp",
-    "last_price": 97.41999816894531
+    "last_price": 97.62000274658203
    },
    "AAPL": {
     "ticker": "AAPL",
@@ -635,7 +635,7 @@
     "entry_ew": 95.6908523526977,
     "entry_real": 6893.4599609375,
     "kind": "tilbakegang i opptrend",
-    "last_price": 342.010009765625
+    "last_price": 342.42999267578125
    },
    "PAYX": {
     "ticker": "PAYX",
@@ -646,7 +646,7 @@
     "entry_ew": 95.6908523526977,
     "entry_real": 6893.4599609375,
     "kind": "tilbakegang i opptrend",
-    "last_price": 107.45999908447266
+    "last_price": 110.80000305175781
    },
    "HUNT.OL": {
     "ticker": "HUNT.OL",
@@ -657,7 +657,7 @@
     "entry_ew": 102.16489305751053,
     "entry_real": 2056.550048828125,
     "kind": "ny 52-ukers topp",
-    "last_price": 29.399999618530273
+    "last_price": 30.899999618530273
    },
    "AUTO.OL": {
     "ticker": "AUTO.OL",
@@ -668,7 +668,7 @@
     "entry_ew": 102.16489305751053,
     "entry_real": 2056.550048828125,
     "kind": "ny 52-ukers topp",
-    "last_price": 17.790000915527344
+    "last_price": 17.719999313354492
    },
    "ANET": {
     "ticker": "ANET",
@@ -679,7 +679,7 @@
     "entry_ew": 98.40852453379742,
     "entry_real": 7196.60009765625,
     "kind": "ny 52-ukers topp",
-    "last_price": 230.6699981689453
+    "last_price": 231.8300018310547
    },
    "ABI.BR": {
     "ticker": "ABI.BR",
@@ -690,7 +690,7 @@
     "entry_ew": 100.13998781674856,
     "entry_real": 636.5499877929688,
     "kind": "tilbakegang i opptrend",
-    "last_price": 70.54000091552734
+    "last_price": 70.72000122070312
    },
    "CSCO": {
     "ticker": "CSCO",
@@ -701,7 +701,7 @@
     "entry_ew": 99.48187192999008,
     "entry_real": 7301.330078125,
     "kind": "ny 52-ukers topp",
-    "last_price": 131.5
+    "last_price": 131.08999633789062
    },
    "SMOP.OL": {
     "ticker": "SMOP.OL",
@@ -712,7 +712,7 @@
     "entry_ew": 103.418243010259,
     "entry_real": 2103.419921875,
     "kind": "ny 52-ukers topp",
-    "last_price": 67.4000015258789
+    "last_price": 68.0
    },
    "FTNT": {
     "ticker": "FTNT",
@@ -723,7 +723,7 @@
     "entry_ew": 99.78974272369959,
     "entry_real": 7349.16015625,
     "kind": "ny 52-ukers topp",
-    "last_price": 195.1300048828125
+    "last_price": 199.41000366210938
    },
    "NONG.OL": {
     "ticker": "NONG.OL",
@@ -733,6 +733,27 @@
     "entry_price": 184.9600067138672,
     "entry_ew": 105.0390386623056,
     "entry_real": 2121.030029296875,
+    "kind": "ny 52-ukers topp",
+    "last_price": 186.1199951171875
+   },
+   "VRSN": {
+    "ticker": "VRSN",
+    "name": "VeriSign, Inc.",
+    "market": "US",
+    "entry_date": "2026-12-23",
+    "entry_price": 338.04998779296875,
+    "entry_ew": 100.39467657625389,
+    "entry_real": 7378.43994140625,
+    "kind": "ny 52-ukers topp"
+   },
+   "V": {
+    "ticker": "V",
+    "name": "Visa Inc.",
+    "market": "US",
+    "entry_date": "2026-12-23",
+    "entry_price": 440.760009765625,
+    "entry_ew": 100.39467657625389,
+    "entry_real": 7378.43994140625,
     "kind": "ny 52-ukers topp"
    }
   },
@@ -1281,7 +1302,7 @@
     "entry_price": 882.0,
     "entry_ew": 101.59620596461119,
     "entry_real": 2125.050048828125,
-    "last_price": 967.0
+    "last_price": 971.0
    },
    "APA": {
     "ticker": "APA",
@@ -1291,7 +1312,7 @@
     "entry_price": 51.65999984741211,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 40.81999969482422
+    "last_price": 41.56999969482422
    },
    "MPCC.OL": {
     "ticker": "MPCC.OL",
@@ -1301,7 +1322,7 @@
     "entry_price": 28.139999389648438,
     "entry_ew": 101.59620596461119,
     "entry_real": 2125.050048828125,
-    "last_price": 22.739999771118164
+    "last_price": 22.75
    },
    "MAERSK-B.CO": {
     "ticker": "MAERSK-B.CO",
@@ -1311,7 +1332,7 @@
     "entry_price": 23790.0,
     "entry_ew": 100.0,
     "entry_real": 640.6599731445312,
-    "last_price": 21620.0
+    "last_price": 21780.0
    },
    "DVN": {
     "ticker": "DVN",
@@ -1321,7 +1342,7 @@
     "entry_price": 51.63999938964844,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 42.060001373291016
+    "last_price": 42.86000061035156
    },
    "OXY": {
     "ticker": "OXY",
@@ -1331,7 +1352,7 @@
     "entry_price": 64.06999969482422,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 50.97999954223633
+    "last_price": 51.93000030517578
    },
    "REP.MC": {
     "ticker": "REP.MC",
@@ -1341,7 +1362,7 @@
     "entry_price": 29.450000762939453,
     "entry_ew": 100.0,
     "entry_real": 640.6599731445312,
-    "last_price": 28.040000915527344
+    "last_price": 28.079999923706055
    },
    "EOG": {
     "ticker": "EOG",
@@ -1351,7 +1372,7 @@
     "entry_price": 163.67999267578125,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 143.57000732421875
+    "last_price": 146.3699951171875
    },
    "CF": {
     "ticker": "CF",
@@ -1361,7 +1382,7 @@
     "entry_price": 120.83999633789062,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 110.9000015258789
+    "last_price": 109.58999633789062
    },
    "HAUTO.OL": {
     "ticker": "HAUTO.OL",
@@ -1371,7 +1392,7 @@
     "entry_price": 184.0,
     "entry_ew": 101.59620596461119,
     "entry_real": 2125.050048828125,
-    "last_price": 166.6999969482422
+    "last_price": 166.8000030517578
    },
    "NUE": {
     "ticker": "NUE",
@@ -1381,7 +1402,7 @@
     "entry_price": 257.3500061035156,
     "entry_ew": 100.0,
     "entry_real": 7676.77001953125,
-    "last_price": 265.70001220703125
+    "last_price": 274.0799865722656
    },
    "ODF.OL": {
     "ticker": "ODF.OL",
@@ -1391,7 +1412,7 @@
     "entry_price": 124.19999694824219,
     "entry_ew": 101.59620596461119,
     "entry_real": 2125.050048828125,
-    "last_price": 131.0
+    "last_price": 130.8000030517578
    },
    "TEN.MI": {
     "ticker": "TEN.MI",
@@ -1401,7 +1422,7 @@
     "entry_price": 26.6200008392334,
     "entry_ew": 100.0,
     "entry_real": 640.6599731445312,
-    "last_price": 28.649999618530273
+    "last_price": 29.09000015258789
    },
    "DD": {
     "ticker": "DD",
@@ -1411,7 +1432,7 @@
     "entry_price": 141.3000030517578,
     "entry_ew": 101.17730961508589,
     "entry_real": 7541.39990234375,
-    "last_price": 150.61000061035156
+    "last_price": 151.11000061035156
    },
    "PNOR.OL": {
     "ticker": "PNOR.OL",
@@ -1431,7 +1452,7 @@
     "entry_price": 31.459999084472656,
     "entry_ew": 101.4498204988306,
     "entry_real": 2116.199951171875,
-    "last_price": 34.220001220703125
+    "last_price": 34.63999938964844
    },
    "AKAST.OL": {
     "ticker": "AKAST.OL",
@@ -1441,7 +1462,7 @@
     "entry_price": 13.220000267028809,
     "entry_ew": 101.4498204988306,
     "entry_real": 2116.199951171875,
-    "last_price": 10.739999771118164
+    "last_price": 10.65999984741211
    },
    "EQNR.OL": {
     "ticker": "EQNR.OL",
@@ -1451,7 +1472,7 @@
     "entry_price": 447.5,
     "entry_ew": 101.4498204988306,
     "entry_real": 2116.199951171875,
-    "last_price": 387.79998779296875
+    "last_price": 384.1000061035156
    },
    "TTE.PA": {
     "ticker": "TTE.PA",
@@ -1461,7 +1482,7 @@
     "entry_price": 85.43000030517578,
     "entry_ew": 100.8647799057224,
     "entry_real": 649.4400024414062,
-    "last_price": 78.83000183105469
+    "last_price": 79.02999877929688
    },
    "ENI.MI": {
     "ticker": "ENI.MI",
@@ -1471,7 +1492,7 @@
     "entry_price": 24.674999237060547,
     "entry_ew": 100.76532859815676,
     "entry_real": 643.9199829101562,
-    "last_price": 24.530000686645508
+    "last_price": 24.469999313354492
    }
   },
   "closed": []
@@ -1489,8 +1510,30 @@
   ]
  },
  "test": {
-  "last_date": "2026-12-22",
-  "pending": [],
+  "last_date": "2026-12-23",
+  "pending": [
+   {
+    "port": "A",
+    "side": "buy",
+    "ticker": "SAN.PA",
+    "market": "EU",
+    "signal": "2026-12-23"
+   },
+   {
+    "port": "B",
+    "side": "buy",
+    "ticker": "SAN.PA",
+    "market": "EU",
+    "signal": "2026-12-23"
+   },
+   {
+    "port": "C",
+    "side": "buy",
+    "ticker": "FLS.CO",
+    "market": "EU",
+    "signal": "2026-12-23"
+   }
+  ],
   "ports": {
    "A": {
     "lots": [
@@ -1504,7 +1547,7 @@
       "buy_nok": 176.3800048828125,
       "shares": 5.505159162713119,
       "fee_buy": 29.0,
-      "last_nok": 184.9600067138672
+      "last_nok": 186.1199951171875
      },
      {
       "ticker": "INDU-C.ST",
@@ -1516,7 +1559,7 @@
       "buy_nok": 477.5928748675615,
       "shares": 2.027877824325937,
       "fee_buy": 31.5,
-      "last_nok": 511.60696574307076
+      "last_nok": 518.0507379695737
      },
      {
       "ticker": "BMPS.MI",
@@ -1528,7 +1571,7 @@
       "buy_nok": 113.13472299255409,
       "shares": 8.383809805787257,
       "fee_buy": 51.5,
-      "last_nok": 116.1997012992615
+      "last_nok": 117.29390011836404
      },
      {
       "ticker": "EVO.ST",
@@ -1540,7 +1583,7 @@
       "buy_nok": 782.5866206288338,
       "shares": 1.2375626856766075,
       "fee_buy": 31.5,
-      "last_nok": 855.2659594044744
+      "last_nok": 858.6351113170313
      },
      {
       "ticker": "ELE.MC",
@@ -1552,7 +1595,7 @@
       "buy_nok": 458.8415452799163,
       "shares": 2.067162421880014,
       "fee_buy": 51.5,
-      "last_nok": 467.6952719443361
+      "last_nok": 474.5283999238891
      },
      {
       "ticker": "INVE-B.ST",
@@ -1564,7 +1607,7 @@
       "buy_nok": 397.0247444704655,
       "shares": 2.4393945553487946,
       "fee_buy": 31.5,
-      "last_nok": 398.37933977317516
+      "last_nok": 402.27282021567044
      },
      {
       "ticker": "AENA.MC",
@@ -1576,7 +1619,7 @@
       "buy_nok": 280.41470432281494,
       "shares": 3.3824902381298863,
       "fee_buy": 51.5,
-      "last_nok": 300.08318432580563
+      "last_nok": 300.98779844216915
      },
      {
       "ticker": "ABI.BR",
@@ -1588,7 +1631,7 @@
       "buy_nok": 760.443147882208,
       "shares": 1.2472990290484172,
       "fee_buy": 51.5,
-      "last_nok": 751.1663544300536
+      "last_nok": 751.0888270515134
      },
      {
       "ticker": "IAG.MC",
@@ -1600,7 +1643,7 @@
       "buy_nok": 50.703132516533515,
       "shares": 18.70693097099491,
       "fee_buy": 51.5,
-      "last_nok": 57.97206415719302
+      "last_nok": 58.6894344433731
      },
      {
       "ticker": "PUB.PA",
@@ -1612,7 +1655,7 @@
       "buy_nok": 1015.2321736410522,
       "shares": 0.9342690515788892,
       "fee_buy": 51.5,
-      "last_nok": 1109.6049166906741
+      "last_nok": 1113.569867236176
      },
      {
       "ticker": "PNDORA.CO",
@@ -1624,7 +1667,7 @@
       "buy_nok": 1141.5494447946548,
       "shares": 0.8484082791299649,
       "fee_buy": 31.5,
-      "last_nok": 1286.5452048613588
+      "last_nok": 1293.9280075222778
      },
      {
       "ticker": "ORNBV.HE",
@@ -1636,7 +1679,7 @@
       "buy_nok": 989.9544964640809,
       "shares": 0.9783277953272478,
       "fee_buy": 31.5,
-      "last_nok": 1112.7995891571045
+      "last_nok": 1124.7215293817135
      },
      {
       "ticker": "PST.MI",
@@ -1648,7 +1691,7 @@
       "buy_nok": 249.5779109933319,
       "shares": 3.8004164560273987,
       "fee_buy": 51.5,
-      "last_nok": 263.4513069956665
+      "last_nok": 265.3025768109437
      },
      {
       "ticker": "INGA.AS",
@@ -1660,7 +1703,7 @@
       "buy_nok": 292.13691722051226,
       "shares": 3.246765280555242,
       "fee_buy": 51.5,
-      "last_nok": 287.83706850732415
+      "last_nok": 289.7830624682465
      },
      {
       "ticker": "ASML.AS",
@@ -1672,7 +1715,7 @@
       "buy_nok": 14522.623463345692,
       "shares": 0.06531189095372211,
       "fee_buy": 51.5,
-      "last_nok": 13353.595069885254
+      "last_nok": 13405.320481705945
      },
      {
       "ticker": "ACKB.BR",
@@ -1684,7 +1727,7 @@
       "buy_nok": 2763.5084838867188,
       "shares": 0.3432231185576055,
       "fee_buy": 51.5,
-      "last_nok": 2736.7415733337402
+      "last_nok": 2759.2316845477326
      },
      {
       "ticker": "AGS.BR",
@@ -1696,7 +1739,7 @@
       "buy_nok": 809.203884601593,
       "shares": 1.1721397018094997,
       "fee_buy": 51.5,
-      "last_nok": 809.8412646066281
+      "last_nok": 816.1930743284611
      },
      {
       "ticker": "SOF.BR",
@@ -1708,7 +1751,7 @@
       "buy_nok": 2821.609339411196,
       "shares": 0.33615567780829997,
       "fee_buy": 51.5,
-      "last_nok": 3047.686660294188
+      "last_nok": 3094.8427013665787
      },
      {
       "ticker": "B2I.OL",
@@ -1720,7 +1763,7 @@
       "buy_nok": 24.200000762939453,
       "shares": 40.12396567718362,
       "fee_buy": 29.0,
-      "last_nok": 23.799999237060547
+      "last_nok": 24.0
      },
      {
       "ticker": "MB.MI",
@@ -1732,7 +1775,7 @@
       "buy_nok": 280.4269637450943,
       "shares": 3.3823423658438863,
       "fee_buy": 51.5,
-      "last_nok": 279.850468585144
+      "last_nok": 283.35760448321525
      },
      {
       "ticker": "ERIC-B.ST",
@@ -1744,7 +1787,7 @@
       "buy_nok": 99.3898519212189,
       "shares": 9.744455608684062,
       "fee_buy": 31.5,
-      "last_nok": 103.80773878610171
+      "last_nok": 106.43262027204037
      },
      {
       "ticker": "GMAB.CO",
@@ -1756,7 +1799,7 @@
       "buy_nok": 4865.545245170593,
       "shares": 0.19905271684839568,
       "fee_buy": 31.5,
-      "last_nok": 5260.420036911964
+      "last_nok": 5239.357219696045
      },
      {
       "ticker": "UCG.MI",
@@ -1768,7 +1811,7 @@
       "buy_nok": 823.7936606643052,
       "shares": 1.1513805523037552,
       "fee_buy": 51.5,
-      "last_nok": 856.6959191549686
+      "last_nok": 868.4464056353463
      },
      {
       "ticker": "RING.OL",
@@ -1792,7 +1835,7 @@
       "buy_nok": 401.3933808505535,
       "shares": 2.4128449700584156,
       "fee_buy": 31.5,
-      "last_nok": 389.51040436168114
+      "last_nok": 389.18708630496985
      },
      {
       "ticker": "KPN.AS",
@@ -1804,7 +1847,7 @@
       "buy_nok": 47.44324600476148,
       "shares": 19.9923082814529,
       "fee_buy": 51.5,
-      "last_nok": 50.73088205573731
+      "last_nok": 51.14880821806946
      },
      {
       "ticker": "TEL2-B.ST",
@@ -1816,7 +1859,7 @@
       "buy_nok": 158.9502273764374,
       "shares": 6.093102325083993,
       "fee_buy": 31.5,
-      "last_nok": 161.1315693454735
+      "last_nok": 161.51327696815315
      }
     ],
     "closed": [
@@ -1944,189 +1987,189 @@
       "market": "NO",
       "units": 0.4702717851739701,
       "buy_date": "2026-10-27",
-      "last_nok": 2121.030029296875
+      "last_nok": 2154.97998046875
      },
      {
       "ticker": "INDU-C.ST",
       "market": "EU",
       "units": 0.14932185773167783,
       "buy_date": "2026-10-27",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "BMPS.MI",
       "market": "EU",
       "units": 0.14932185773167783,
       "buy_date": "2026-10-27",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "EVO.ST",
       "market": "EU",
       "units": 0.14932185773167783,
       "buy_date": "2026-10-27",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ELE.MC",
       "market": "EU",
       "units": 0.14947986674141034,
       "buy_date": "2026-10-28",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "INVE-B.ST",
       "market": "EU",
       "units": 0.14947986674141034,
       "buy_date": "2026-10-28",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "AENA.MC",
       "market": "EU",
       "units": 0.14947986674141034,
       "buy_date": "2026-10-28",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ABI.BR",
       "market": "EU",
       "units": 0.14947986674141034,
       "buy_date": "2026-10-28",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "IAG.MC",
       "market": "EU",
       "units": 0.14947986674141034,
       "buy_date": "2026-10-28",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "PUB.PA",
       "market": "EU",
       "units": 0.14931775190886265,
       "buy_date": "2026-10-29",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "PNDORA.CO",
       "market": "EU",
       "units": 0.14931775190886265,
       "buy_date": "2026-10-29",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ORNBV.HE",
       "market": "EU",
       "units": 0.14931775190886265,
       "buy_date": "2026-10-29",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "PST.MI",
       "market": "EU",
       "units": 0.14931775190886265,
       "buy_date": "2026-10-29",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "INGA.AS",
       "market": "EU",
       "units": 0.14954517981789978,
       "buy_date": "2026-10-30",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ASML.AS",
       "market": "EU",
       "units": 0.1497947485669662,
       "buy_date": "2026-11-02",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ACKB.BR",
       "market": "EU",
       "units": 0.14641687000030942,
       "buy_date": "2026-11-04",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "AGS.BR",
       "market": "EU",
       "units": 0.14772282829910002,
       "buy_date": "2026-11-06",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "SOF.BR",
       "market": "EU",
       "units": 0.144457887996413,
       "buy_date": "2026-11-09",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "B2I.OL",
       "market": "NO",
       "units": 0.4804435657686305,
       "buy_date": "2026-11-10",
-      "last_nok": 2121.030029296875
+      "last_nok": 2154.97998046875
      },
      {
       "ticker": "MB.MI",
       "market": "EU",
       "units": 0.14397866799849457,
       "buy_date": "2026-11-10",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ERIC-B.ST",
       "market": "EU",
       "units": 0.1420635261116227,
       "buy_date": "2026-11-11",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "GMAB.CO",
       "market": "EU",
       "units": 0.14320792394637955,
       "buy_date": "2026-11-16",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "UCG.MI",
       "market": "EU",
       "units": 0.14733892884609745,
       "buy_date": "2026-11-24",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "RING.OL",
       "market": "NO",
       "units": 0.47966921561201503,
       "buy_date": "2026-12-01",
-      "last_nok": 2121.030029296875
+      "last_nok": 2154.97998046875
      },
      {
       "ticker": "NOVO-B.CO",
       "market": "EU",
       "units": 0.14510597135192077,
       "buy_date": "2026-12-01",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "KPN.AS",
       "market": "EU",
       "units": 0.1428193778033742,
       "buy_date": "2026-12-04",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "TEL2-B.ST",
       "market": "EU",
       "units": 0.14507445511124298,
       "buy_date": "2026-12-21",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      }
     ],
     "bench_realized": 6038.032851014301
@@ -2143,7 +2186,7 @@
       "buy_nok": 176.3800048828125,
       "shares": 5.505159162713119,
       "fee_buy": 29.0,
-      "last_nok": 184.9600067138672
+      "last_nok": 186.1199951171875
      },
      {
       "ticker": "ALL",
@@ -2155,7 +2198,7 @@
       "buy_nok": 2343.7498559108935,
       "shares": 0.4046933582130792,
       "fee_buy": 51.5,
-      "last_nok": 2564.247424560046
+      "last_nok": 2589.4586146157817
      },
      {
       "ticker": "MU",
@@ -2167,7 +2210,7 @@
       "buy_nok": 8647.972194202244,
       "shares": 0.10967889103943829,
       "fee_buy": 51.5,
-      "last_nok": 7957.631683349609
+      "last_nok": 7652.550395545084
      },
      {
       "ticker": "INDU-C.ST",
@@ -2179,7 +2222,7 @@
       "buy_nok": 477.5928748675615,
       "shares": 2.027877824325937,
       "fee_buy": 31.5,
-      "last_nok": 511.60696574307076
+      "last_nok": 518.0507379695737
      },
      {
       "ticker": "SNDK",
@@ -2191,7 +2234,7 @@
       "buy_nok": 12149.769180033356,
       "shares": 0.07806732670763347,
       "fee_buy": 51.5,
-      "last_nok": 913.6355724665991
+      "last_nok": 866.6101592428749
      },
      {
       "ticker": "ACGL",
@@ -2203,7 +2246,7 @@
       "buy_nok": 956.7431735992432,
       "shares": 0.9913841312624865,
       "fee_buy": 51.5,
-      "last_nok": 1002.4626391675847
+      "last_nok": 1016.0325476878061
      },
      {
       "ticker": "MO",
@@ -2215,7 +2258,7 @@
       "buy_nok": 681.2944604603399,
       "shares": 1.3922027185706363,
       "fee_buy": 51.5,
-      "last_nok": 753.9856323533313
+      "last_nok": 762.5454762613226
      },
      {
       "ticker": "BMY",
@@ -2227,7 +2270,7 @@
       "buy_nok": 565.3652071505494,
       "shares": 1.6776766380450907,
       "fee_buy": 51.5,
-      "last_nok": 554.5474579334259
+      "last_nok": 556.7981131742854
      },
      {
       "ticker": "BMPS.MI",
@@ -2239,7 +2282,7 @@
       "buy_nok": 113.76528902942846,
       "shares": 8.337340924389029,
       "fee_buy": 51.5,
-      "last_nok": 116.1997012992615
+      "last_nok": 117.29390011836404
      },
      {
       "ticker": "USB",
@@ -2251,7 +2294,7 @@
       "buy_nok": 560.8399565132568,
       "shares": 1.6912133113639523,
       "fee_buy": 51.5,
-      "last_nok": 523.413213347736
+      "last_nok": 525.9310829622045
      },
      {
       "ticker": "EVO.ST",
@@ -2263,7 +2306,7 @@
       "buy_nok": 774.8796957731247,
       "shares": 1.2498714384736762,
       "fee_buy": 31.5,
-      "last_nok": 855.2659594044744
+      "last_nok": 858.6351113170313
      },
      {
       "ticker": "PNC",
@@ -2275,7 +2318,7 @@
       "buy_nok": 2144.121527936426,
       "shares": 0.4423723131556204,
       "fee_buy": 51.5,
-      "last_nok": 1991.0988993565406
+      "last_nok": 1999.6099749032292
      },
      {
       "ticker": "HST",
@@ -2287,7 +2330,7 @@
       "buy_nok": 237.69108600515756,
       "shares": 3.9904735846064456,
       "fee_buy": 51.5,
-      "last_nok": 237.2368983543547
+      "last_nok": 238.59942093667632
      },
      {
       "ticker": "TRV",
@@ -2299,7 +2342,7 @@
       "buy_nok": 3663.430219321075,
       "shares": 0.2589103499222051,
       "fee_buy": 51.5,
-      "last_nok": 3770.723639589007
+      "last_nok": 3802.8021295350627
      },
      {
       "ticker": "CPAY",
@@ -2311,7 +2354,7 @@
       "buy_nok": 3707.071113404876,
       "shares": 0.2558623697749408,
       "fee_buy": 51.5,
-      "last_nok": 4562.0108222378185
+      "last_nok": 4623.905788589967
      },
      {
       "ticker": "INVE-B.ST",
@@ -2323,7 +2366,7 @@
       "buy_nok": 400.806874799493,
       "shares": 2.416375718316958,
       "fee_buy": 31.5,
-      "last_nok": 398.37933977317516
+      "last_nok": 402.27282021567044
      },
      {
       "ticker": "ABI.BR",
@@ -2335,7 +2378,7 @@
       "buy_nok": 744.0160297339171,
       "shares": 1.2748381245753706,
       "fee_buy": 51.5,
-      "last_nok": 751.1663544300536
+      "last_nok": 751.0888270515134
      },
      {
       "ticker": "EXPE",
@@ -2347,7 +2390,7 @@
       "buy_nok": 2643.6943429194507,
       "shares": 0.35877823869478215,
       "fee_buy": 51.5,
-      "last_nok": 2355.2600253370183
+      "last_nok": 2313.3424022828985
      },
      {
       "ticker": "ORNBV.HE",
@@ -2359,7 +2402,7 @@
       "buy_nok": 1027.9319763183594,
       "shares": 0.9421829676597658,
       "fee_buy": 31.5,
-      "last_nok": 1112.7995891571045
+      "last_nok": 1124.7215293817135
      },
      {
       "ticker": "NXPI",
@@ -2371,7 +2414,7 @@
       "buy_nok": 2370.167990961345,
       "shares": 0.40018260461583843,
       "fee_buy": 51.5,
-      "last_nok": 2709.0762969122443
+      "last_nok": 2677.1964651555754
      },
      {
       "ticker": "HAS",
@@ -2383,7 +2426,7 @@
       "buy_nok": 1090.5500525063107,
       "shares": 0.8697445823968829,
       "fee_buy": 51.5,
-      "last_nok": 1045.1354481763337
+      "last_nok": 1066.4519997975149
      },
      {
       "ticker": "PUB.PA",
@@ -2395,7 +2438,7 @@
       "buy_nok": 1029.473889967834,
       "shares": 0.9213443966312111,
       "fee_buy": 51.5,
-      "last_nok": 1109.6049166906741
+      "last_nok": 1113.569867236176
      },
      {
       "ticker": "PM",
@@ -2407,7 +2450,7 @@
       "buy_nok": 1919.1505740400025,
       "shares": 0.4942290682295518,
       "fee_buy": 51.5,
-      "last_nok": 1797.2310428302153
+      "last_nok": 1824.928148578154
      },
      {
       "ticker": "MTB",
@@ -2419,7 +2462,7 @@
       "buy_nok": 2065.4976252579945,
       "shares": 0.45921137279522456,
       "fee_buy": 51.5,
-      "last_nok": 1870.5408279233234
+      "last_nok": 1891.0293530997005
      },
      {
       "ticker": "AENA.MC",
@@ -2431,7 +2474,7 @@
       "buy_nok": 287.33671471052185,
       "shares": 3.3010052368545,
       "fee_buy": 51.5,
-      "last_nok": 300.08318432580563
+      "last_nok": 300.98779844216915
      },
      {
       "ticker": "ADBE",
@@ -2443,7 +2486,7 @@
       "buy_nok": 2289.3752755997557,
       "shares": 0.4143051644302912,
       "fee_buy": 51.5,
-      "last_nok": 2015.3697002755216
+      "last_nok": 2035.241048728698
      },
      {
       "ticker": "IAG.MC",
@@ -2455,7 +2498,7 @@
       "buy_nok": 52.13703687633415,
       "shares": 18.19244162743241,
       "fee_buy": 51.5,
-      "last_nok": 57.97206415719302
+      "last_nok": 58.6894344433731
      },
      {
       "ticker": "ACKB.BR",
@@ -2467,7 +2510,7 @@
       "buy_nok": 2763.5084838867188,
       "shares": 0.3432231185576055,
       "fee_buy": 51.5,
-      "last_nok": 2736.7415733337402
+      "last_nok": 2759.2316845477326
      },
      {
       "ticker": "INGA.AS",
@@ -2479,7 +2522,7 @@
       "buy_nok": 287.9347295210464,
       "shares": 3.2941493427268904,
       "fee_buy": 51.5,
-      "last_nok": 287.83706850732415
+      "last_nok": 289.7830624682465
      },
      {
       "ticker": "RF",
@@ -2491,7 +2534,7 @@
       "buy_nok": 269.10811965408357,
       "shares": 3.524605653739542,
       "fee_buy": 51.5,
-      "last_nok": 239.6241855826629
+      "last_nok": 241.57694346238713
      },
      {
       "ticker": "ASML.AS",
@@ -2503,7 +2546,7 @@
       "buy_nok": 14388.944549560547,
       "shares": 0.065918663925143,
       "fee_buy": 51.5,
-      "last_nok": 13353.595069885254
+      "last_nok": 13405.320481705945
      },
      {
       "ticker": "SYF",
@@ -2515,7 +2558,7 @@
       "buy_nok": 688.4391879232207,
       "shares": 1.377754225266129,
       "fee_buy": 51.5,
-      "last_nok": 623.3809537808265
+      "last_nok": 630.1446363908544
      },
      {
       "ticker": "NTAP",
@@ -2527,7 +2570,7 @@
       "buy_nok": 1574.2923382258741,
       "shares": 0.6024929277550181,
       "fee_buy": 51.5,
-      "last_nok": 1973.4925967587915
+      "last_nok": 2013.1081174051214
      },
      {
       "ticker": "AGS.BR",
@@ -2539,7 +2582,7 @@
       "buy_nok": 809.203884601593,
       "shares": 1.1721397018094997,
       "fee_buy": 51.5,
-      "last_nok": 809.8412646066281
+      "last_nok": 816.1930743284611
      },
      {
       "ticker": "SOF.BR",
@@ -2551,7 +2594,7 @@
       "buy_nok": 2821.609339411196,
       "shares": 0.33615567780829997,
       "fee_buy": 51.5,
-      "last_nok": 3047.686660294188
+      "last_nok": 3094.8427013665787
      },
      {
       "ticker": "GL",
@@ -2563,7 +2606,7 @@
       "buy_nok": 1536.6858120946563,
       "shares": 0.6172374291053678,
       "fee_buy": 51.5,
-      "last_nok": 1396.2659006702015
+      "last_nok": 1407.2799086640298
      },
      {
       "ticker": "B2I.OL",
@@ -2575,7 +2618,7 @@
       "buy_nok": 24.200000762939453,
       "shares": 40.12396567718362,
       "fee_buy": 29.0,
-      "last_nok": 23.799999237060547
+      "last_nok": 24.0
      },
      {
       "ticker": "MB.MI",
@@ -2587,7 +2630,7 @@
       "buy_nok": 280.4269637450943,
       "shares": 3.3823423658438863,
       "fee_buy": 51.5,
-      "last_nok": 279.850468585144
+      "last_nok": 283.35760448321525
      },
      {
       "ticker": "ERIC-B.ST",
@@ -2599,7 +2642,7 @@
       "buy_nok": 99.3898519212189,
       "shares": 9.744455608684062,
       "fee_buy": 31.5,
-      "last_nok": 103.80773878610171
+      "last_nok": 106.43262027204037
      },
      {
       "ticker": "PNDORA.CO",
@@ -2611,7 +2654,7 @@
       "buy_nok": 1361.2589263916016,
       "shares": 0.711473755082937,
       "fee_buy": 31.5,
-      "last_nok": 1286.5452048613588
+      "last_nok": 1293.9280075222778
      },
      {
       "ticker": "ELE.MC",
@@ -2623,7 +2666,7 @@
       "buy_nok": 474.3271849155426,
       "shares": 1.9996745498972135,
       "fee_buy": 51.5,
-      "last_nok": 467.6952719443361
+      "last_nok": 474.5283999238891
      },
      {
       "ticker": "GEN",
@@ -2635,7 +2678,7 @@
       "buy_nok": 290.7380044693946,
       "shares": 3.2623873914627723,
       "fee_buy": 51.5,
-      "last_nok": 320.8914809352973
+      "last_nok": 319.88597898097214
      },
      {
       "ticker": "YUM",
@@ -2647,7 +2690,7 @@
       "buy_nok": 1551.288787231897,
       "shares": 0.6114270971380469,
       "fee_buy": 51.5,
-      "last_nok": 1611.917798214461
+      "last_nok": 1644.8868347125535
      },
      {
       "ticker": "GMAB.CO",
@@ -2659,7 +2702,7 @@
       "buy_nok": 4865.545245170593,
       "shares": 0.19905271684839568,
       "fee_buy": 31.5,
-      "last_nok": 5260.420036911964
+      "last_nok": 5239.357219696045
      },
      {
       "ticker": "UCG.MI",
@@ -2671,7 +2714,7 @@
       "buy_nok": 823.7936606643052,
       "shares": 1.1513805523037552,
       "fee_buy": 51.5,
-      "last_nok": 856.6959191549686
+      "last_nok": 868.4464056353463
      },
      {
       "ticker": "HON",
@@ -2683,7 +2726,7 @@
       "buy_nok": 2299.8237656153506,
       "shares": 0.412422905694348,
       "fee_buy": 51.5,
-      "last_nok": 2283.8403538332495
+      "last_nok": 2300.836830391665
      },
      {
       "ticker": "RING.OL",
@@ -2707,7 +2750,7 @@
       "buy_nok": 1678.4012522109551,
       "shares": 0.5651211227056359,
       "fee_buy": 51.5,
-      "last_nok": 1642.7535299195733
+      "last_nok": 1629.6022468454903
      },
      {
       "ticker": "NOVO-B.CO",
@@ -2719,7 +2762,7 @@
       "buy_nok": 401.3933808505535,
       "shares": 2.4128449700584156,
       "fee_buy": 31.5,
-      "last_nok": 389.51040436168114
+      "last_nok": 389.18708630496985
      },
      {
       "ticker": "KPN.AS",
@@ -2731,7 +2774,7 @@
       "buy_nok": 47.44324600476148,
       "shares": 19.9923082814529,
       "fee_buy": 51.5,
-      "last_nok": 50.73088205573731
+      "last_nok": 51.14880821806946
      },
      {
       "ticker": "SPG",
@@ -2743,7 +2786,7 @@
       "buy_nok": 2289.298454673888,
       "shares": 0.4143190670764308,
       "fee_buy": 51.5,
-      "last_nok": 2183.6735921647924
+      "last_nok": 2207.1438590779435
      },
      {
       "ticker": "MAR",
@@ -2755,7 +2798,7 @@
       "buy_nok": 4224.7944072508835,
       "shares": 0.22450796620354327,
       "fee_buy": 51.5,
-      "last_nok": 3989.956477461965
+      "last_nok": 3960.6111641490133
      },
      {
       "ticker": "UNP",
@@ -2767,7 +2810,7 @@
       "buy_nok": 2827.790918213257,
       "shares": 0.335420838185346,
       "fee_buy": 51.5,
-      "last_nok": 2811.530683411547
+      "last_nok": 2867.361423758848
      },
      {
       "ticker": "TEL2-B.ST",
@@ -2779,7 +2822,7 @@
       "buy_nok": 158.9502273764374,
       "shares": 6.093102325083993,
       "fee_buy": 31.5,
-      "last_nok": 161.1315693454735
+      "last_nok": 161.51327696815315
      },
      {
       "ticker": "VRSN",
@@ -2791,7 +2834,7 @@
       "buy_nok": 3317.977217732754,
       "shares": 0.28586694174112826,
       "fee_buy": 51.5,
-      "last_nok": 3309.2806302017416
+      "last_nok": 3355.18004423019
      },
      {
       "ticker": "BF-B",
@@ -2803,7 +2846,7 @@
       "buy_nok": 271.35524723231174,
       "shares": 3.495417942620337,
       "fee_buy": 51.5,
-      "last_nok": 271.35524723231174
+      "last_nok": 271.45149771694196
      }
     ],
     "closed": [
@@ -2950,392 +2993,392 @@
       "market": "NO",
       "units": 0.4702717851739701,
       "buy_date": "2026-10-27",
-      "last_nok": 2121.030029296875
+      "last_nok": 2154.97998046875
      },
      {
       "ticker": "ALL",
       "market": "US",
       "units": 0.013906750935653684,
       "buy_date": "2026-10-27",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "MU",
       "market": "US",
       "units": 0.013906750935653684,
       "buy_date": "2026-10-27",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "INDU-C.ST",
       "market": "EU",
       "units": 0.14932185773167783,
       "buy_date": "2026-10-27",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "SNDK",
       "market": "US",
       "units": 0.013906750935653684,
       "buy_date": "2026-10-27",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "ACGL",
       "market": "US",
       "units": 0.013834525609112809,
       "buy_date": "2026-10-28",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "MO",
       "market": "US",
       "units": 0.013834525609112809,
       "buy_date": "2026-10-28",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "BMY",
       "market": "US",
       "units": 0.013834525609112809,
       "buy_date": "2026-10-28",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "BMPS.MI",
       "market": "EU",
       "units": 0.14947986674141034,
       "buy_date": "2026-10-28",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "USB",
       "market": "US",
       "units": 0.014004931664456684,
       "buy_date": "2026-10-29",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "EVO.ST",
       "market": "EU",
       "units": 0.14931775190886265,
       "buy_date": "2026-10-29",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "PNC",
       "market": "US",
       "units": 0.014004931664456684,
       "buy_date": "2026-10-29",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "HST",
       "market": "US",
       "units": 0.014004931664456684,
       "buy_date": "2026-10-29",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "TRV",
       "market": "US",
       "units": 0.014268399652107683,
       "buy_date": "2026-10-30",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "CPAY",
       "market": "US",
       "units": 0.014268399652107683,
       "buy_date": "2026-10-30",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "INVE-B.ST",
       "market": "EU",
       "units": 0.14954517981789978,
       "buy_date": "2026-10-30",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ABI.BR",
       "market": "EU",
       "units": 0.14954517981789978,
       "buy_date": "2026-10-30",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "EXPE",
       "market": "US",
       "units": 0.014268399652107683,
       "buy_date": "2026-10-30",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "ORNBV.HE",
       "market": "EU",
       "units": 0.1497947485669662,
       "buy_date": "2026-11-02",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "NXPI",
       "market": "US",
       "units": 0.014391543831644807,
       "buy_date": "2026-11-02",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "HAS",
       "market": "US",
       "units": 0.014391543831644807,
       "buy_date": "2026-11-02",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "PUB.PA",
       "market": "EU",
       "units": 0.1497947485669662,
       "buy_date": "2026-11-02",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "PM",
       "market": "US",
       "units": 0.014391543831644807,
       "buy_date": "2026-11-02",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "MTB",
       "market": "US",
       "units": 0.014204674830019595,
       "buy_date": "2026-11-03",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "AENA.MC",
       "market": "EU",
       "units": 0.14876956818568296,
       "buy_date": "2026-11-03",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ADBE",
       "market": "US",
       "units": 0.014204674830019595,
       "buy_date": "2026-11-03",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "IAG.MC",
       "market": "EU",
       "units": 0.14876956818568296,
       "buy_date": "2026-11-03",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ACKB.BR",
       "market": "EU",
       "units": 0.14641687000030942,
       "buy_date": "2026-11-04",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "INGA.AS",
       "market": "EU",
       "units": 0.14641687000030942,
       "buy_date": "2026-11-04",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "RF",
       "market": "US",
       "units": 0.014030457765533329,
       "buy_date": "2026-11-04",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "ASML.AS",
       "market": "EU",
       "units": 0.14641687000030942,
       "buy_date": "2026-11-04",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "SYF",
       "market": "US",
       "units": 0.014630833907546279,
       "buy_date": "2026-11-05",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "NTAP",
       "market": "US",
       "units": 0.014630833907546279,
       "buy_date": "2026-11-05",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "AGS.BR",
       "market": "EU",
       "units": 0.14772282829910002,
       "buy_date": "2026-11-06",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "SOF.BR",
       "market": "EU",
       "units": 0.144457887996413,
       "buy_date": "2026-11-09",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "GL",
       "market": "US",
       "units": 0.014143434195297015,
       "buy_date": "2026-11-10",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "B2I.OL",
       "market": "NO",
       "units": 0.4804435657686305,
       "buy_date": "2026-11-10",
-      "last_nok": 2121.030029296875
+      "last_nok": 2154.97998046875
      },
      {
       "ticker": "MB.MI",
       "market": "EU",
       "units": 0.14397866799849457,
       "buy_date": "2026-11-10",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ERIC-B.ST",
       "market": "EU",
       "units": 0.1420635261116227,
       "buy_date": "2026-11-11",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "PNDORA.CO",
       "market": "EU",
       "units": 0.14208243698026565,
       "buy_date": "2026-11-12",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ELE.MC",
       "market": "EU",
       "units": 0.14208243698026565,
       "buy_date": "2026-11-12",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "GEN",
       "market": "US",
       "units": 0.01382783080856832,
       "buy_date": "2026-11-13",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "YUM",
       "market": "US",
       "units": 0.014099622491066732,
       "buy_date": "2026-11-16",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "GMAB.CO",
       "market": "EU",
       "units": 0.14320792394637955,
       "buy_date": "2026-11-16",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "UCG.MI",
       "market": "EU",
       "units": 0.14733892884609745,
       "buy_date": "2026-11-24",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "HON",
       "market": "US",
       "units": 0.013733563384113412,
       "buy_date": "2026-12-01",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "RING.OL",
       "market": "NO",
       "units": 0.47966921561201503,
       "buy_date": "2026-12-01",
-      "last_nok": 2121.030029296875
+      "last_nok": 2154.97998046875
      },
      {
       "ticker": "QCOM",
       "market": "US",
       "units": 0.013733563384113412,
       "buy_date": "2026-12-01",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "NOVO-B.CO",
       "market": "EU",
       "units": 0.14510597135192077,
       "buy_date": "2026-12-01",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "KPN.AS",
       "market": "EU",
       "units": 0.1428193778033742,
       "buy_date": "2026-12-04",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "SPG",
       "market": "US",
       "units": 0.013955021998087987,
       "buy_date": "2026-12-07",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "MAR",
       "market": "US",
       "units": 0.013955021998087987,
       "buy_date": "2026-12-07",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "UNP",
       "market": "US",
       "units": 0.013698939451298391,
       "buy_date": "2026-12-17",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "TEL2-B.ST",
       "market": "EU",
       "units": 0.14507445511124298,
       "buy_date": "2026-12-21",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "VRSN",
       "market": "US",
       "units": 0.013643589328960181,
       "buy_date": "2026-12-21",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      },
      {
       "ticker": "BF-B",
       "market": "US",
       "units": 0.013679443849049417,
       "buy_date": "2026-12-22",
-      "last_nok": 73102.38713173196
+      "last_nok": 73231.75667179283
      }
     ],
     "bench_realized": 7071.616202133717
@@ -3352,7 +3395,7 @@
       "buy_nok": 439.99151341246034,
       "shares": 2.1557233971257297,
       "fee_buy": 51.5,
-      "last_nok": 482.1776463027345
+      "last_nok": 488.8661933761905
      },
      {
       "ticker": "PLT.OL",
@@ -3364,7 +3407,7 @@
       "buy_nok": 16.1200008392334,
       "shares": 60.235728873955615,
       "fee_buy": 29.0,
-      "last_nok": 13.880000114440918
+      "last_nok": 13.84000015258789
      },
      {
       "ticker": "AC.PA",
@@ -3376,7 +3419,7 @@
       "buy_nok": 469.5393010260086,
       "shares": 2.0200651956660405,
       "fee_buy": 51.5,
-      "last_nok": 524.4533948898315
+      "last_nok": 529.0120879685055
      },
      {
       "ticker": "IDR.MC",
@@ -3388,7 +3431,7 @@
       "buy_nok": 649.2189764467621,
       "shares": 1.4609862533458768,
       "fee_buy": 51.5,
-      "last_nok": 745.2030524862057
+      "last_nok": 752.3632471627207
      },
      {
       "ticker": "AUTO.OL",
@@ -3400,7 +3443,7 @@
       "buy_nok": 14.800000190734863,
       "shares": 65.60810726258423,
       "fee_buy": 29.0,
-      "last_nok": 17.790000915527344
+      "last_nok": 17.719999313354492
      },
      {
       "ticker": "COL.MC",
@@ -3412,7 +3455,7 @@
       "buy_nok": 53.43457957008877,
       "shares": 17.750677700305975,
       "fee_buy": 51.5,
-      "last_nok": 53.72319628897094
+      "last_nok": 53.95264590296938
      },
      {
       "ticker": "MONC.MI",
@@ -3424,7 +3467,7 @@
       "buy_nok": 437.4469276504351,
       "shares": 2.1682630281448647,
       "fee_buy": 51.5,
-      "last_nok": 379.9491835476074
+      "last_nok": 381.27954711242637
      },
      {
       "ticker": "AFK.OL",
@@ -3448,7 +3491,7 @@
       "buy_nok": 119.64361193194418,
       "shares": 7.927711180597982,
       "fee_buy": 51.5,
-      "last_nok": 120.33144085861204
+      "last_nok": 122.03068865876776
      },
      {
       "ticker": "ZEAL.CO",
@@ -3460,7 +3503,7 @@
       "buy_nok": 314.0249574184418,
       "shares": 3.084149769374741,
       "fee_buy": 31.5,
-      "last_nok": 328.3311179280281
+      "last_nok": 328.8804762363434
      },
      {
       "ticker": "CRNA.OL",
@@ -3472,7 +3515,7 @@
       "buy_nok": 10.640000343322754,
       "shares": 91.25939555155762,
       "fee_buy": 29.0,
-      "last_nok": 9.270000457763672
+      "last_nok": 9.199999809265137
      },
      {
       "ticker": "SAB.MC",
@@ -3484,7 +3527,7 @@
       "buy_nok": 36.3172477280159,
       "shares": 26.117067215649904,
       "fee_buy": 51.5,
-      "last_nok": 36.23786728587493
+      "last_nok": 35.67459420480691
      },
      {
       "ticker": "AIR.PA",
@@ -3496,7 +3539,7 @@
       "buy_nok": 1980.115385008423,
       "shares": 0.47901248946458,
       "fee_buy": 51.5,
-      "last_nok": 2208.561033485108
+      "last_nok": 2234.0432215422043
      },
      {
       "ticker": "GMAB.CO",
@@ -3508,7 +3551,7 @@
       "buy_nok": 5339.193775653839,
       "shares": 0.1813944278284594,
       "fee_buy": 31.5,
-      "last_nok": 5260.420036911964
+      "last_nok": 5239.357219696045
      },
      {
       "ticker": "BN.PA",
@@ -3520,7 +3563,7 @@
       "buy_nok": 652.4723919664611,
       "shares": 1.4537013545375503,
       "fee_buy": 51.5,
-      "last_nok": 705.1635421280516
+      "last_nok": 706.9070932114264
      },
      {
       "ticker": "FGR.PA",
@@ -3532,7 +3575,7 @@
       "buy_nok": 1042.2014872415166,
       "shares": 0.9100927331340466,
       "fee_buy": 51.5,
-      "last_nok": 1189.470915912476
+      "last_nok": 1199.59670897873
      },
      {
       "ticker": "RED.MC",
@@ -3544,7 +3587,7 @@
       "buy_nok": 159.43200918878938,
       "shares": 5.9492444762258865,
       "fee_buy": 51.5,
-      "last_nok": 180.71012692724616
+      "last_nok": 180.2315704089815
      },
      {
       "ticker": "SAAB-B.ST",
@@ -3556,7 +3599,7 @@
       "buy_nok": 632.9507112494139,
       "shares": 1.5301349422425454,
       "fee_buy": 31.5,
-      "last_nok": 701.2347680442363
+      "last_nok": 715.6236525922941
      },
      {
       "ticker": "MRK.DE",
@@ -3568,7 +3611,7 @@
       "buy_nok": 1555.2611115396721,
       "shares": 0.6098654386471525,
       "fee_buy": 51.5,
-      "last_nok": 1621.812256694946
+      "last_nok": 1638.2275109291077
      },
      {
       "ticker": "ADYEN.AS",
@@ -3580,7 +3623,7 @@
       "buy_nok": 8499.969763136469,
       "shares": 0.11158863224591116,
       "fee_buy": 51.5,
-      "last_nok": 9084.490931502078
+      "last_nok": 8970.158286774298
      },
      {
       "ticker": "ALFA.ST",
@@ -3592,7 +3635,7 @@
       "buy_nok": 515.0725898890232,
       "shares": 1.8803174911883227,
       "fee_buy": 31.5,
-      "last_nok": 511.0388996787042
+      "last_nok": 517.106767944988
      },
      {
       "ticker": "ELI.BR",
@@ -3604,7 +3647,7 @@
       "buy_nok": 1399.1396198272705,
       "shares": 0.6779166185838524,
       "fee_buy": 51.5,
-      "last_nok": 1524.9081126440433
+      "last_nok": 1536.8007509365852
      },
      {
       "ticker": "ELO.OL",
@@ -3616,7 +3659,7 @@
       "buy_nok": 34.70000076293945,
       "shares": 27.98270831846939,
       "fee_buy": 29.0,
-      "last_nok": 38.900001525878906
+      "last_nok": 38.849998474121094
      },
      {
       "ticker": "ABN.AS",
@@ -3628,7 +3671,7 @@
       "buy_nok": 450.18126651136845,
       "shares": 2.1069290762592128,
       "fee_buy": 51.5,
-      "last_nok": 402.41815782818594
+      "last_nok": 404.64483414367714
      },
      {
       "ticker": "TIT.MI",
@@ -3640,7 +3683,7 @@
       "buy_nok": 60.53761847455371,
       "shares": 15.667943733179577,
       "fee_buy": 51.5,
-      "last_nok": 63.892799377441406
+      "last_nok": 64.06345836086348
      },
      {
       "ticker": "SHB-A.ST",
@@ -3652,7 +3695,7 @@
       "buy_nok": 158.33034430626685,
       "shares": 6.116957581590164,
       "fee_buy": 31.5,
-      "last_nok": 149.01356337404104
+      "last_nok": 149.19446526654156
      },
      {
       "ticker": "EQT.ST",
@@ -3664,7 +3707,7 @@
       "buy_nok": 299.9031026828652,
       "shares": 3.229376393028343,
       "fee_buy": 31.5,
-      "last_nok": 280.60750309562536
+      "last_nok": 282.7190223634243
      },
      {
       "ticker": "PEXIP.OL",
@@ -3676,7 +3719,7 @@
       "buy_nok": 70.4000015258789,
       "shares": 13.792613337416793,
       "fee_buy": 29.0,
-      "last_nok": 82.4000015258789
+      "last_nok": 82.5999984741211
      },
      {
       "ticker": "PARB.OL",
@@ -3688,7 +3731,7 @@
       "buy_nok": 48.04999923706055,
       "shares": 20.20811686613048,
       "fee_buy": 29.0,
-      "last_nok": 49.70000076293945
+      "last_nok": 50.0
      },
      {
       "ticker": "NAPA.OL",
@@ -3700,7 +3743,7 @@
       "buy_nok": 37.849998474121094,
       "shares": 25.653897995898067,
       "fee_buy": 29.0,
-      "last_nok": 39.900001525878906
+      "last_nok": 40.0
      },
      {
       "ticker": "BMPS.MI",
@@ -3712,7 +3755,7 @@
       "buy_nok": 115.13685633788737,
       "shares": 8.238022386302404,
       "fee_buy": 51.5,
-      "last_nok": 116.1997012992615
+      "last_nok": 117.29390011836404
      },
      {
       "ticker": "NOVO-B.CO",
@@ -3724,7 +3767,7 @@
       "buy_nok": 408.5447883813322,
       "shares": 2.3706091169030175,
       "fee_buy": 31.5,
-      "last_nok": 389.51040436168114
+      "last_nok": 389.18708630496985
      },
      {
       "ticker": "ENR.DE",
@@ -3736,7 +3779,7 @@
       "buy_nok": 1426.9633837043802,
       "shares": 0.6646982051758785,
       "fee_buy": 51.5,
-      "last_nok": 1413.0957137335208
+      "last_nok": 1453.3228304451914
      }
     ],
     "closed": [],
@@ -3749,231 +3792,231 @@
       "market": "EU",
       "units": 0.14932185773167783,
       "buy_date": "2026-10-27",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "PLT.OL",
       "market": "NO",
       "units": 0.4702717851739701,
       "buy_date": "2026-10-27",
-      "last_nok": 2121.030029296875
+      "last_nok": 2154.97998046875
      },
      {
       "ticker": "AC.PA",
       "market": "EU",
       "units": 0.14932185773167783,
       "buy_date": "2026-10-27",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "IDR.MC",
       "market": "EU",
       "units": 0.14932185773167783,
       "buy_date": "2026-10-27",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "AUTO.OL",
       "market": "NO",
       "units": 0.4702717851739701,
       "buy_date": "2026-10-27",
-      "last_nok": 2121.030029296875
+      "last_nok": 2154.97998046875
      },
      {
       "ticker": "COL.MC",
       "market": "EU",
       "units": 0.14947986674141034,
       "buy_date": "2026-10-28",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "MONC.MI",
       "market": "EU",
       "units": 0.14947986674141034,
       "buy_date": "2026-10-28",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "AFK.OL",
       "market": "NO",
       "units": 0.469655561078442,
       "buy_date": "2026-10-28",
-      "last_nok": 2121.030029296875
+      "last_nok": 2154.97998046875
      },
      {
       "ticker": "MRL.MC",
       "market": "EU",
       "units": 0.14947986674141034,
       "buy_date": "2026-10-28",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ZEAL.CO",
       "market": "EU",
       "units": 0.14947986674141034,
       "buy_date": "2026-10-28",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "CRNA.OL",
       "market": "NO",
       "units": 0.4677859267243496,
       "buy_date": "2026-10-29",
-      "last_nok": 2121.030029296875
+      "last_nok": 2154.97998046875
      },
      {
       "ticker": "SAB.MC",
       "market": "EU",
       "units": 0.14931775190886265,
       "buy_date": "2026-10-29",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "AIR.PA",
       "market": "EU",
       "units": 0.14931775190886265,
       "buy_date": "2026-10-29",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "GMAB.CO",
       "market": "EU",
       "units": 0.14931775190886265,
       "buy_date": "2026-10-29",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "BN.PA",
       "market": "EU",
       "units": 0.14931775190886265,
       "buy_date": "2026-10-29",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "FGR.PA",
       "market": "EU",
       "units": 0.14954517981789978,
       "buy_date": "2026-10-30",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "RED.MC",
       "market": "EU",
       "units": 0.14954517981789978,
       "buy_date": "2026-10-30",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "SAAB-B.ST",
       "market": "EU",
       "units": 0.1497947485669662,
       "buy_date": "2026-11-02",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "MRK.DE",
       "market": "EU",
       "units": 0.1497947485669662,
       "buy_date": "2026-11-02",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ADYEN.AS",
       "market": "EU",
       "units": 0.1497947485669662,
       "buy_date": "2026-11-02",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ALFA.ST",
       "market": "EU",
       "units": 0.14641687000030942,
       "buy_date": "2026-11-04",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ELI.BR",
       "market": "EU",
       "units": 0.14772282829910002,
       "buy_date": "2026-11-06",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ELO.OL",
       "market": "NO",
       "units": 0.4808801986072789,
       "buy_date": "2026-11-09",
-      "last_nok": 2121.030029296875
+      "last_nok": 2154.97998046875
      },
      {
       "ticker": "ABN.AS",
       "market": "EU",
       "units": 0.14397866799849457,
       "buy_date": "2026-11-10",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "TIT.MI",
       "market": "EU",
       "units": 0.14397866799849457,
       "buy_date": "2026-11-10",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "SHB-A.ST",
       "market": "EU",
       "units": 0.1420635261116227,
       "buy_date": "2026-11-11",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "EQT.ST",
       "market": "EU",
       "units": 0.1420635261116227,
       "buy_date": "2026-11-11",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "PEXIP.OL",
       "market": "NO",
       "units": 0.4754772823780179,
       "buy_date": "2026-11-16",
-      "last_nok": 2121.030029296875
+      "last_nok": 2154.97998046875
      },
      {
       "ticker": "PARB.OL",
       "market": "NO",
       "units": 0.49257686306585685,
       "buy_date": "2026-11-24",
-      "last_nok": 2121.030029296875
+      "last_nok": 2154.97998046875
      },
      {
       "ticker": "NAPA.OL",
       "market": "NO",
       "units": 0.47966921561201503,
       "buy_date": "2026-12-01",
-      "last_nok": 2121.030029296875
+      "last_nok": 2154.97998046875
      },
      {
       "ticker": "BMPS.MI",
       "market": "EU",
       "units": 0.14510597135192077,
       "buy_date": "2026-12-01",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "NOVO-B.CO",
       "market": "EU",
       "units": 0.1428193778033742,
       "buy_date": "2026-12-04",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      },
      {
       "ticker": "ENR.DE",
       "market": "EU",
       "units": 0.14507445511124298,
       "buy_date": "2026-12-21",
-      "last_nok": 6890.838152876589
+      "last_nok": 6978.47755335446
      }
     ],
     "bench_realized": 0.0
@@ -4936,6 +4979,30 @@
      "invested": 33000.0,
      "value": 32745.34,
      "bench": 33506.97,
+     "fees": 1379.5,
+     "open": 33
+    }
+   },
+   {
+    "date": "2026-12-23",
+    "A": {
+     "invested": 33000.0,
+     "value": 32918.13,
+     "bench": 33825.43,
+     "fees": 1591.34,
+     "open": 27
+    },
+    "B": {
+     "invested": 63000.0,
+     "value": 60296.39,
+     "bench": 64527.34,
+     "fees": 3232.81,
+     "open": 56
+    },
+    "C": {
+     "invested": 33000.0,
+     "value": 32889.74,
+     "bench": 33959.67,
      "fees": 1379.5,
      "open": 33
     }
